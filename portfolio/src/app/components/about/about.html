@@ -1,0 +1,55 @@
+<div class="py-24 container mx-auto px-6 md:px-12 relative z-10" data-aos="fade-up">
+  <div class="text-center mb-16">
+    <h2 class="text-3xl md:text-5xl font-bold mb-4">About <span class="text-accent-primary">Me</span></h2>
+    <div class="w-20 h-1 bg-gradient-to-r from-accent-primary to-accent-secondary mx-auto rounded-full"></div>
+  </div>
+
+  <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+    <!-- Image Card (Left) -->
+    <div class="w-full lg:w-5/12" data-aos="fade-right" data-aos-delay="200">
+      <div class="relative group">
+        <!-- Glow Behind -->
+        <div class="absolute -inset-1 bg-gradient-to-r from-accent-primary to-accent-secondary rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+        <div class="relative glass-card p-2 md:p-4 rounded-2xl">
+          <!-- Placeholder image styling instead of actual image since we use dummy content -->
+          <div class="w-full aspect-square bg-dark-bg rounded-xl overflow-hidden relative flex items-center justify-center">
+            <div class="absolute inset-0 bg-gradient-to-br from-gray-800 to-black opacity-50"></div>
+             <lucide-angular [img]="UserIcon" class="w-32 h-32 text-gray-500 relative z-10" strokeWidth="1"></lucide-angular>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Text (Right) -->
+    <div class="w-full lg:w-7/12" data-aos="fade-left" data-aos-delay="400">
+      <h3 class="text-2xl font-semibold mb-4">I'm a Passionate Full Stack Developer</h3>
+      <p class="text-gray-400 mb-6 leading-relaxed text-lg text-justify">
+        Hi there! I am a software engineer with over 4 years of experience specializing in building high-quality, scalable web applications. My journey started with a fascination for creating things from scratch, and it has evolved into a career where I focus on crafting immersive digital experiences.
+      </p>
+      <p class="text-gray-400 mb-8 leading-relaxed text-lg text-justify">
+        I enjoy working across the entire stack, from designing intuitive user interfaces with modern frameworks like Angular, to architecting robust server-side logic and databases. When I'm not coding, you'll find me exploring new tech trends or designing conceptual UI/UX.
+      </p>
+
+      <!-- Highlights Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+        <div class="flex items-center space-x-3 text-gray-300">
+          <div class="w-10 h-10 rounded-full glass flex items-center justify-center text-accent-primary">
+            <lucide-angular [img]="CodeIcon" class="w-5 h-5"></lucide-angular>
+          </div>
+          <span class="font-medium">Clean Code</span>
+        </div>
+        <div class="flex items-center space-x-3 text-gray-300">
+          <div class="w-10 h-10 rounded-full glass flex items-center justify-center text-accent-secondary">
+            <lucide-angular [img]="SmartphoneIcon" class="w-5 h-5"></lucide-angular>
+          </div>
+          <span class="font-medium">Responsive Design</span>
+        </div>
+      </div>
+
+      <button class="flex items-center space-x-2 px-8 py-3 rounded-full bg-accent-primary text-white font-medium hover:bg-violet-600 hover:shadow-[0_0_20px_rgba(139,92,246,0.6)] transition-all duration-300">
+        <span>Download CV</span>
+        <lucide-angular [img]="DownloadIcon" class="w-5 h-5"></lucide-angular>
+      </button>
+    </div>
+  </div>
+</div>
