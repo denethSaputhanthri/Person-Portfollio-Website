@@ -1,0 +1,45 @@
+<div class="py-24 container mx-auto px-6 md:px-12 relative z-10" data-aos="fade-up">
+  <div class="text-center mb-16">
+    <h2 class="text-3xl md:text-5xl font-bold mb-4">My <span class="text-accent-secondary">Skills</span></h2>
+    <div class="w-20 h-1 bg-gradient-to-r from-accent-secondary to-accent-primary mx-auto rounded-full"></div>
+    <p class="text-gray-400 mt-6 max-w-2xl mx-auto">
+      Here are some of the technologies I work with. I'm always eager to learn new tools and expand my technical horizons.
+    </p>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    <div *ngFor="let category of skillCategories; let i = index" 
+         class="glass-card p-8 group relative overflow-hidden" 
+         [attr.data-aos]="'fade-up'" 
+         [attr.data-aos-delay]="i * 150">
+      
+      <!-- Subtle glowing background effect on hover inside the card -->
+      <div class="absolute -inset-2 bg-gradient-to-b from-accent-primary/5 to-accent-secondary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-3xl blur-xl pointer-events-none"></div>
+
+      <h3 class="text-2xl font-semibold mb-8 text-white relative z-10 flex items-center">
+        <span class="w-8 h-8 rounded-full bg-accent-primary/20 flex items-center justify-center mr-3">
+          <div class="w-2 h-2 rounded-full bg-accent-primary shadow-[0_0_8px_theme('colors.accent.primary')]"></div>
+        </span>
+        {{ category.title }}
+      </h3>
+
+      <div class="space-y-6 relative z-10">
+        <div *ngFor="let skill of category.skills">
+          <div class="flex justify-between mb-2">
+            <span class="text-gray-300 font-medium">{{ skill.name }}</span>
+            <span class="text-accent-secondary font-bold text-sm">{{ skill.level }}%</span>
+          </div>
+          <!-- Progress Bar Container -->
+          <div class="w-full h-2 bg-gray-800 rounded-full overflow-hidden">
+            <!-- Animated Progress -->
+            <div class="h-full bg-gradient-to-r from-accent-primary to-accent-secondary rounded-full transform origin-left transition-transform duration-1000 ease-out"
+                 [style.width.%]="skill.level"
+                 data-aos="scale-x"
+                 [attr.data-aos-delay]="(i * 150) + 200">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
